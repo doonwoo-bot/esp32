@@ -1,0 +1,27 @@
+menu "MPU6050 IMU"
+
+config IMU_I2C_SDA_GPIO
+    int "I2C SDA GPIO"
+    range 0 21
+    default 4
+    help
+        Keep SDA off GPIO8 on boards that use GPIO8 for the onboard RGB LED.
+
+config IMU_I2C_SCL_GPIO
+    int "I2C SCL GPIO"
+    range 0 21
+    default 9
+
+config IMU_I2C_ADDRESS
+    hex "MPU6050 I2C address"
+    range 0x68 0x69
+    default 0x68
+    help
+        AD0 low selects 0x68; AD0 high selects 0x69.
+
+config IMU_OUTPUT_INTERVAL_MS
+    int "Serial output interval (ms)"
+    range 20 1000
+    default 100
+
+endmenu

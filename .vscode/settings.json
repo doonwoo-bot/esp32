@@ -1,0 +1,5 @@
+{
+    "cmake.sourceDirectory": "D:/esp32-c3/hello_c3_demo",
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
+}

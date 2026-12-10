@@ -1,0 +1,7 @@
+GY521mpu-6050资料/
+IMU/build/
+hello_c3_demo/build/
+IMU/led_test/build_c3/
+IMU/led_test/build/
+hello_c3_demo/__pycache__/
+.agents/skills/
